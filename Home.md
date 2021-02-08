@@ -3,8 +3,7 @@ Welcome to the Training Team Important Links wiki!
 Training Coordinators can find all the important links here!
 
 # Table of Content
-[Links for New batch](Links-needed-for-new-batches)
-1. [Links for New batch](#Links-needed-for-new-batches)
+1. [Links for New batch](Links-needed-for-new-batches)
 2. [General Links](#Links-needed-for-general-details)
 
 
