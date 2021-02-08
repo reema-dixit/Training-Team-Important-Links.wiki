@@ -1,11 +1,11 @@
-Welcome to the Training Team Important Links wiki!
+## Welcome to the Training Team Important Links wiki!
 
-Training Coordinators can find all the important links here!
+##  Training Coordinators can find all the important links here!
 
 # Table of Content
-1. [Links for New batch](#Links-needed-for-new-batches)
-2. [General Links](#Links-needed-for-general-details)
-3. [Dashboard Links](#Links-of-Dasboards)
+1. [Links for New batch](#Links-for-New-batch)
+2. [General Links](#General-Links)
+3. [Dashboard Links](#Dashboard-Links)
 
 
 ## Links for New batch:
